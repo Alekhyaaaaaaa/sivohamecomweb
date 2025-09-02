@@ -1,0 +1,15 @@
+Ecommerce
+
+index--
+
+Admin -- register, login, dashboard-items, update, deleteitem, reading reviews, payment checkig
+password encryption -- bcrypt
+
+User -- read items, add to cart(session data), buy now (razorepay), review, search...
+
+AWS deployment.
+
+
+security
+search- 2step
+enter pwd

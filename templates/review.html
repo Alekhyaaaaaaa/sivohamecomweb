@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url(/static/5.jpg);
+      background-repeat: no-repeat;
+      background-size: 100% 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.484);
+      padding: 20px;
+      max-width: 500px;
+      margin: auto;
+      margin-top: 5%;
+      color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+       backdrop-filter: blur(5px);
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .button-52 {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .button-52:hover {
+      background: #45a049;
+    }
+
+    /* Star Rating */
+    .rate {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: center;
+      margin-top: 15px;
+    }
+
+    .rate input {
+      display: none;
+    }
+
+    .rate label {
+      font-size: 30px;
+      color: lightgray;
+      padding: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .rate input:checked ~ label {
+      color: gold;
+    }
+
+    .rate label:hover,
+    .rate label:hover ~ label {
+      color: gold;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#" style="margin-left: 45%;"><button type="button" class="button-52">Go to home</button></a>
+
+  <div class="container ">
+    <form method="POST">
+      <label>Review Title</label>
+      <input type="text" name="title" required>
+
+      <label>Review Description</label>
+      <textarea name="review" rows="4" required></textarea>
+
+      <div class="rate">
+        <input type="radio" id="star5" name="rate" value="5" required>
+        <label for="star5" title="5 stars">★</label>
+        <input type="radio" id="star4" name="rate" value="4">
+        <label for="star4" title="4 stars">★</label>
+        <input type="radio" id="star3" name="rate" value="3">
+        <label for="star3" title="3 stars">★</label>
+        <input type="radio" id="star2" name="rate" value="2">
+        <label for="star2" title="2 stars">★</label>
+        <input type="radio" id="star1" name="rate" value="1">
+        <label for="star1" title="1 star">★</label>
+      </div>
+
+      <center>
+        <button type="submit" class="button-52">Submit</button>
+      </center>
+    </form>
+  </div>
+
+</body>
+</html>
